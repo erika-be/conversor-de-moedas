@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conversor de moedas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <img class="logo" src="./assets.img/dinheiro.webp" alt="Logo do site">
+    <main>
+        <label for=""> moeda que você tem:
+            <select  class="currency-select2">
+            <option value="real"> R$ real Brasileiro</option>
+            <option value="dolar"> US$ dolar Americano</option>
+            <option  value="euro"> €Euro</option>
+            <option value="libra"> £Libra</option>
+            <option value="bitcoin"> ₿ Bitcoin</option>
+        </select>
+        </label>
+        <label for=""> moeda que você quer:
+            <select class="currency-select1" >
+                 <option value="real"> R$ real Brasileiro</option>
+                <option value="dolar"> US$ dolar Americano</option>
+                <option  value="euro"> €Euro</option>
+                <option value="libra"> £Libra</option>
+                <option value="bitcoin"> ₿ Bitcoin</option>
+               
+                
+        </select>
+        </label>
+        <label for="">valor a ser convertido:
+            <input class="currency-value" type="number" placeholder="0,00">
+        </label>
+        <button class="convert-button">converter</button>
+    <section>
+        <div >
+            <img class="img-real"src="./assets.img/brasil 2.png" alt="logo real Brasileiro">
+            <p class="currencyname" >real Brasileiro</p>
+            <p class="currency-1" >R$ 0,00</p>
+        </div>
+        <img class="arrow" src="./assets.img/—Pngtree—neon down arrow_7361856.png" alt="seta para baixo">
+        <div>
+            <img class="img-dolar" src="./assets.img/estados-unidos (1).png" alt="logo dolar Americano">
+            <p class="currencyname-2">dolar Americano</p>
+            <p class="currency-2" >US$ 0,00</p>
+        </div>
+    </section>
+    </main>
+</body>
+<script src="./scripte.js"></script>
+</html>
